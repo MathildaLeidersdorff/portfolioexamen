@@ -1,0 +1,46 @@
+/* för html */
+:root {
+  /* Farver */
+  --blue: #006aa7;
+  --darkblue: #005789;
+  --lightblue: #c6dcf2;
+  --yellow: #ffd23a;
+  --yellow-10darker: #e5bd34;
+  --lightyellow: #fbf9e3;
+  --lightbeige: #fdfbf7;
+  --black: #000000;
+  --white: #ffffff;
+
+  /* Baggrundsfarver */
+  --color-background: var(--lightbeige);
+
+  /* Tekst */
+  --color-text: var(--black);
+  --color-text-h1: var(--darkblue);
+
+  /* buttons */
+  --color-btn: var(--yellow);
+  --color-text-btn: var(--darkblue);
+  --color-btn-hover: var(--yellow-10darker);
+
+  /***************** Fonts *******************/
+  --font-family-h1: "Abril Fatface", serif;
+  --font-family-h2: "Abril Fatface", serif;
+  --font-family-h3: "EB Garamond", serif;
+  --font-family-primary: "EB Garamond", serif;
+
+  --font-size-h1: 64px;
+  --font-size-h1-mobil: 28px;
+  --font-size-h2: 40px;
+  --font-size-h2-mobil: 30px;
+  --font-size-h3: 28px;
+  --font-size-h3-mobil: 20px;
+  --font-size-h4: 20px;
+  --font-size-nav: 18px;
+  --font-size-p-desktop: 18px;
+  --font-size-p: 16px;
+
+  --font-weight-bold: 700;
+  --font-weight-medium: 600;
+  --font-weight-regular: 400;
+}

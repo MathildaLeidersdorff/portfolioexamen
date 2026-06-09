@@ -1,0 +1,233 @@
+/* img */
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body {
+  background-color: var(--lightbeige);
+}
+
+/****** header ******/
+.menu {
+  display: none;
+}
+
+header {
+  /* position:relative -> logo o burger samma rad */
+  position: relative;
+  height: 120px;
+}
+
+.logo {
+  width: 17%;
+  height: auto;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+/* burger meny */
+.burger {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  width: 25px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.burger .line {
+  display: block;
+  width: 40px;
+  height: 1.8px;
+  background-color: black;
+  margin-bottom: 9px;
+  transition: 0.2s linear;
+}
+
+nav.active .menu {
+  display: block;
+  right: 0.5px;
+  position: absolute;
+  width: 30%;
+  padding-block: 50px;
+  padding-right: 50px;
+  list-style: none;
+  background-color: var(--lightblue);
+  border: solid 2px var(--blue);
+}
+
+.menu a {
+  display: grid;
+  justify-content: start;
+  padding: 20px;
+  text-decoration: none;
+  color: var(--blue);
+}
+
+.menu a:hover {
+  color: var(--yellow);
+}
+
+/* Översta strecket */
+.burger.active .line:nth-child(1) {
+  transform: rotate(45deg) translate(8px, 7px);
+  transition: 0.2s linear;
+}
+
+/* Mittenstrecket försvinner */
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+  transition: 0.15s linear;
+}
+
+/* Nedersta strecket */
+.burger.active .line:nth-child(3) {
+  transform: rotate(-45deg) translate(8px, -7px);
+  transition: 0.2s linear;
+}
+
+/***** typografi *****/
+h1 {
+  font-family: var(--font-family-h1);
+  font-size: var(--font-size-h1-mobil);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-h1);
+  display: grid;
+  justify-items: center;
+}
+
+h2 {
+  font-family: var(--font-family-h2);
+  font-size: var(--font-size-h2-mobil);
+  font-weight: var(--font-weight-regular);
+}
+
+h3 {
+  font-family: var(--font-family-h3);
+  font-size: var(--font-size-h3-mobil);
+  font-weight: var(--font-weight-medium);
+}
+
+a {
+  font-family: var(--font-family-h3);
+  font-size: var(--font-size-nav);
+  font-weight: var(--font-weight-medium);
+}
+
+li,
+p {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-p);
+  font-weight: var(--font-weight-regular);
+  max-width: 60ch;
+  transition: 0.5s;
+  /* max-width: ca 60 tecken: läsbarhet */
+}
+
+p:hover {
+  transform: translateY(-3px);
+}
+
+/**** button design *****/
+.cta-btn,
+.cta-btnn {
+  display: block;
+  height: 50px;
+  width: fit-content;
+  padding-inline: 0.7rem;
+  text-decoration: none;
+  text-align: center;
+  place-content: center;
+  cursor: pointer;
+  background-color: var(--color-btn);
+  color: var(--color-text-btn);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-btn);
+  font-weight: var(--font-weight-bold);
+  border: solid 2px var(--blue);
+}
+
+.cta-btn:hover {
+  background-color: var(--color-btn-hover);
+}
+
+/***** footer *****/
+footer {
+  border: 1px solid var(--lightblue);
+  background-color: var(--lightblue);
+  display: grid;
+  justify-content: center;
+}
+footer h2 {
+  color: var(--color-text-h1);
+  display: grid;
+  justify-content: center;
+}
+
+footer h3 {
+  color: var(--color-text-h1);
+  display: grid;
+  justify-content: center;
+}
+
+/******************************* desktop version ****************************/
+@media screen and (min-width: 800px) {
+  /**** fonts som ändras ****/
+  h1 {
+    font-family: var(--font-family-h1);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-medium);
+  }
+
+  h2 {
+    font-family: var(--font-family-h2);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-regular);
+  }
+
+  h3 {
+    font-family: var(--font-family-h3);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-medium);
+  }
+
+  p,
+  li {
+    font-size: var(--font-size-p-desktop);
+    max-width: 50ch;
+    /* läsbarhet */
+  }
+
+  /**** space på sidan ******/
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /**** header *****/
+  .burger {
+    display: none;
+  }
+  .menu {
+    display: flex;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    list-style: none;
+  }
+
+  .logo {
+    width: 10%;
+  }
+
+  /***** footer *****/
+  footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-block: 50px;
+  }
+}

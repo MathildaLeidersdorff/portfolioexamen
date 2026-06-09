@@ -1,0 +1,119 @@
+/**** index.html ****/
+
+.desktopgrid {
+  display: none;
+}
+
+.monsterdesktop {
+  display: none;
+}
+
+.forsidegrid1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.over {
+  display: grid;
+}
+
+.over h2,
+.over img {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.h2projekt {
+  display: grid;
+  grid-column: 1/-1;
+}
+
+.projektforside {
+  background-image: url(../imgs/bakgrundtextur.webp);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.h2projekt {
+  display: grid;
+  justify-content: center;
+}
+
+.projektforside h3 {
+  display: grid;
+  justify-content: center;
+}
+
+.forsidegrid1-1-nr2 {
+  /**** grid läggs på img *****/
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/***** projekt.html *****/
+
+.gridprojekter {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.gridprojekter h3 {
+  display: grid;
+  justify-content: center;
+}
+
+/***** tema1-2-3-4-5-6.html *****/
+
+.tema1grid1-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.cta-btnn {
+  display: grid;
+  grid-column: 1/-1;
+  justify-self: center;
+}
+
+/******************************* desktop version ****************************/
+@media (min-width: 800px) {
+  /**** index.html *****/
+
+  .desktopgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .forsidegrid1-1 {
+    display: none;
+  }
+
+  .projektforside {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .forsidegrid1-1-nr2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .monsterdesktop {
+    display: grid;
+  }
+  /* **** ommig.html ****/
+
+  .grid1-1ommig {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .kompetencerommig {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
